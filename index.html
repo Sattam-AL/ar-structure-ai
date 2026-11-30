@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AR STRUCTURE AI</title>
+<meta name="description" content="AR STRUCTURE AI — نظام ذكي للكشف المبكر عن العيوب الإنشائية والإشراف الهندسي عن بُعد">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident engineering product, calm and exact
+   IDEA: a structural drawing sheet — blueprint grid, frame elevation, status colours
+   PICTURE: the presentation film, framed large in the first screen
+   COLOUR and TYPE: deep navy ground, cyan accent, green/amber/red only as status; Tajawal
+   LAYOUT: hero with film, then problem, solution, model, integration, beneficiaries, roadmap */
+:root{--bg:#06182a;--bg2:#0a2236;--ink:#e6f3fa;--mute:#8fb7cc;--acc:#22d3ee;--ok:#22c55e;--warn:#facc15;--bad:#ef4444;--line:rgba(34,211,238,.22)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Tajawal,system-ui,sans-serif;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:
+ linear-gradient(rgba(90,190,230,.07) 1px,transparent 1px) 0 0/60px 60px,
+ linear-gradient(90deg,rgba(90,190,230,.07) 1px,transparent 1px) 0 0/60px 60px,
+ radial-gradient(ellipse at 30% 0%,#0d2a44,#06182a 55%,#030c16)}
+a{color:var(--acc)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+nav{position:sticky;top:0;z-index:5;background:rgba(6,24,42,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.08em;direction:ltr;color:var(--ink);text-decoration:none;font-size:17px}
+.logo svg{width:32px;height:32px}
+.links{display:flex;gap:18px;margin-inline-start:auto;overflow-x:auto;white-space:nowrap}
+.links a{color:var(--mute);text-decoration:none;font-size:15px}
+.links a:hover{color:var(--ink)}
+section{padding:clamp(48px,7vw,96px) 0}
+h1{font-size:clamp(38px,6vw,68px);line-height:1.05;margin:0;direction:ltr;text-align:right;letter-spacing:.03em}
+h1 span,.c{color:var(--acc)}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.15;margin:0 0 10px;text-wrap:balance}
+.en{direction:ltr;text-align:right;color:var(--mute);font-size:15px;letter-spacing:.02em}
+.lead{font-size:clamp(19px,2.2vw,23px);color:#cfe6f2;max-width:760px;margin:14px 0 0}
+.hero{padding-top:clamp(36px,5vw,64px)}
+.film{margin-top:32px;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 90px rgba(0,0,0,.55);background:#000}
+.film video{display:block;width:100%;aspect-ratio:16/9}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.tag{padding:6px 16px;border-radius:999px;border:1px solid var(--line);background:rgba(34,211,238,.08);font-size:15px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));margin-top:30px}
+.card{background:linear-gradient(160deg,rgba(18,52,80,.8),rgba(8,26,44,.8));border:1px solid var(--line);border-radius:20px;padding:26px}
+.card h3{margin:14px 0 6px;font-size:22px}
+.card p{margin:0;color:var(--mute);font-size:16px}
+.card svg{width:56px;height:56px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.elev{width:100%;height:auto}
+.legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:18px}
+.legend span{display:flex;align-items:center;gap:8px;font-weight:700}
+.legend i{width:14px;height:14px;border-radius:50%;display:inline-block}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:18px;margin-top:30px}
+.stat{border:1px solid var(--line);border-radius:18px;padding:22px;background:rgba(10,34,54,.7)}
+.stat b{display:block;font-size:clamp(34px,4vw,48px);line-height:1.1;direction:ltr;text-align:right;color:var(--acc)}
+.stat small{color:var(--mute);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chip{padding:8px 18px;border-radius:12px;border:1px solid var(--line);background:rgba(34,211,238,.1);font-weight:700}
+.chip em{font-style:normal;font-weight:400;color:var(--mute);font-size:13px;margin-inline-start:6px;direction:ltr}
+.hub{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px;margin-top:30px}
+.app{border:1px solid var(--line);border-radius:16px;padding:20px;background:#0a1d30;text-align:center}
+.app b{display:block;font-size:26px;direction:ltr}
+.app small{color:var(--mute)}
+.road{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:14px}
+.road li{display:flex;gap:16px;align-items:flex-start;border:1px solid var(--line);border-radius:16px;padding:18px 20px;background:rgba(10,34,54,.7)}
+.dot{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#04101c;background:var(--ok)}
+.dot.next{background:none;border:3px dashed var(--acc)}
+.road h3{margin:0;font-size:20px}
+.road p{margin:2px 0 0;color:var(--mute);font-size:15px}
+.st{display:inline-block;margin-inline-start:8px;padding:2px 12px;border-radius:999px;font-size:13px;font-weight:700;vertical-align:middle}
+.st.done{color:var(--ok);border:1px solid var(--ok)}.st.dev{color:var(--warn);border:1px solid var(--warn)}
+footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--mute);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+@media(max-width:820px){.split{grid-template-columns:1fr}.links{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+ <a class="logo" href="#top"><svg viewBox="0 0 100 100"><polygon points="50,4 90,27 90,73 50,96 10,73 10,27" fill="none" stroke="#22d3ee" stroke-width="6"/><path d="M30 72V40H70V72M30 52H70" fill="none" stroke="#e6f3fa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="58" cy="46" r="5" fill="#ef4444"/></svg>AR STRUCTURE AI</a>
+ <div class="links"><a href="#problem">المشكلة</a><a href="#solution">الحل</a><a href="#model">النموذج</a><a href="#integration">التكامل</a><a href="#users">المستفيدون</a><a href="#roadmap">المراحل</a></div>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+ <h1>AR STRUCTURE <span>AI</span></h1>
+ <p class="lead">نظام ذكي للكشف المبكر عن العيوب الإنشائية والإشراف الهندسي عن بُعد — يصنّف حالة العناصر الإنشائية بالذكاء الاصطناعي، ويربط النتائج مباشرة ببرامج التصميم الإنشائي.</p>
+ <div class="en">Intelligent early defect detection and remote engineering supervision.</div>
+ <div class="tags"><span class="tag">المعرض السعودي الخليجي للاختراعات · أثر مبتكر 2027</span><span class="tag">مسار اقتصاد المستقبل والتقنيات الناشئة</span></div>
+ <div class="film"><video src="video.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video></div>
+</div></header>
+
+<section id="problem"><div class="wrap">
+ <h2>المشكلة</h2><div class="en">The problem</div>
+ <div class="grid">
+  <div class="card"><svg viewBox="0 0 60 60"><rect x="4" y="12" width="52" height="36" rx="4" fill="#284b63" stroke="#7fd3f0" stroke-width="2"/><ellipse cx="30" cy="36" rx="12" ry="5" fill="#071624" stroke="#ef4444" stroke-width="2" stroke-dasharray="3 2"/><path d="M18 14l4 8-3 5 4 6" stroke="#ef4444" stroke-width="2.5" fill="none"/></svg>
+   <h3>عيوب تحت السطح</h3><p>التشققات الداخلية والفراغات وضعف التنفيذ لا تُرى بالفحص البصري، وتُكتشف غالبًا بعد أن يصبح الإصلاح مكلفًا.</p></div>
+  <div class="card"><svg viewBox="0 0 60 60"><circle cx="30" cy="40" r="7" fill="#22d3ee"/><path d="M12 14c-5-6-5-11 0-11s5 5 0 11zM48 14c-5-6-5-11 0-11s5 5 0 11zM30 22c-5-6-5-11 0-11s5 5 0 11z" fill="#facc15"/><path d="M30 34L12 15M30 34l18-19" stroke="#22d3ee" stroke-dasharray="3 3"/></svg>
+   <h3>إشراف محدود</h3><p>لا يستطيع المهندس المشرف التواجد باستمرار في كل موقع، خصوصًا مع تعدد المشاريع وبُعد المواقع.</p></div>
+  <div class="card"><svg viewBox="0 0 60 60"><rect x="4" y="10" width="20" height="30" rx="3" fill="#e6f3fa"/><path d="M28 25h10" stroke="#facc15" stroke-width="3" stroke-dasharray="3 2"/><path d="M38 20l6 5-6 5z" fill="#facc15"/><rect x="44" y="12" width="14" height="26" rx="3" fill="#0f2a44" stroke="#7fd3f0" stroke-width="2"/></svg>
+   <h3>نقل يدوي للبيانات</h3><p>ملاحظات الموقع تُنقل يدويًا إلى برامج التصميم، فتتأخر القرارات وتزيد احتمالات الخطأ.</p></div>
+ </div>
+</div></section>
+
+<section id="solution"><div class="wrap split">
+ <div>
+  <h2>الحل</h2><div class="en">The solution</div>
+  <p class="lead">يحلل AR STRUCTURE AI العناصر الإنشائية بنموذج ذكاء اصطناعي، ويعرض لكل عنصر مستوى خطورة واضحًا بمصطلحات مألوفة في سوق البناء السعودي، ويتيح للمهندس المتابعة عن بُعد وإضافة ملاحظاته وتوثيق حالة المنشأ.</p>
+  <div class="legend"><span><i style="background:var(--ok)"></i>سليم</span><span><i style="background:var(--warn)"></i>يحتاج متابعة</span><span><i style="background:var(--bad)"></i>خطر</span></div>
+ </div>
+ <svg class="elev" viewBox="0 0 520 400" role="img" aria-label="واجهة إنشائية ملوّنة حسب حالة العناصر">
+  <g stroke-width="10" stroke-linecap="round">
+   <path d="M40 360V40M160 360V40M280 360V40M400 360V40M500 360V40" stroke="#22c55e"/>
+   <path d="M40 280H500M40 200H500M40 120H500M40 40H500" stroke="#22c55e"/>
+   <path d="M160 280H280" stroke="#ef4444"/><path d="M400 200V120" stroke="#ef4444"/>
+   <path d="M40 200H160M280 120H400" stroke="#facc15"/><path d="M160 360V280" stroke="#facc15"/>
+  </g>
+  <circle cx="220" cy="280" r="34" fill="none" stroke="#ef4444" stroke-width="3"/>
+  <line x1="10" y1="360" x2="510" y2="360" stroke="#3b6b86" stroke-width="3"/>
+ </svg>
+</div></section>
+
+<section id="model"><div class="wrap">
+ <h2>نموذج الذكاء الاصطناعي</h2><div class="en">The AI model</div>
+ <div class="stats">
+  <div class="stat"><b>400,000</b>عينة تدريب<br><small>مولّدة من معادلات SBC 304 و ACI 318-19</small></div>
+  <div class="stat"><b>5</b>أنواع من العناصر الإنشائية</div>
+  <div class="stat"><b>97.4%</b>دقة التصنيف<br><small>على بيانات اختبار اصطناعية</small></div>
+ </div>
+ <div class="chips"><span class="chip">جسر<em>Beam</em></span><span class="chip">عمود<em>Column</em></span><span class="chip">بلاطة<em>Slab</em></span><span class="chip">جدار<em>Wall</em></span><span class="chip">كابولي<em>Cantilever</em></span></div>
+</div></section>
+
+<section id="integration"><div class="wrap">
+ <h2>تكامل مباشر مع برامج التصميم الإنشائي</h2><div class="en">Direct integration — no manual re-entry</div>
+ <div class="hub">
+  <div class="app"><b>SAP2000</b><small>تحليل إنشائي</small></div>
+  <div class="app"><b>ETABS</b><small>تحليل المباني</small></div>
+  <div class="app"><b>AutoCAD</b><small>رسومات تنفيذية</small></div>
+  <div class="app"><b>Revit</b><small>نمذجة BIM</small></div>
+ </div>
+</div></section>
+
+<section id="users"><div class="wrap">
+ <h2>من يستفيد؟</h2><div class="en">Who benefits</div>
+ <div class="grid">
+  <div class="card"><h3>المهندسون المشرفون والمكاتب الاستشارية</h3><p>إشراف أدق على عدة مواقع دون حضور دائم.</p></div>
+  <div class="card"><h3>المقاولون</h3><p>اكتشاف أخطاء التنفيذ مبكرًا قبل أن تتحول إلى إعادة عمل مكلفة.</p></div>
+  <div class="card"><h3>الملّاك والمطورون</h3><p>تقارير واضحة عن حالة المنشأ وسلامته.</p></div>
+  <div class="card"><h3>البلديات والجهات الحكومية</h3><p>دعم فحص المباني والبنية التحتية ومتابعة الالتزام بالكود.</p></div>
+  <div class="card"><h3>إدارة المرافق والصيانة</h3><p>متابعة دورية لحالة المنشآت القائمة.</p></div>
+ </div>
+</div></section>
+
+<section id="roadmap"><div class="wrap">
+ <h2>مراحل المشروع</h2><div class="en">Status and roadmap</div>
+ <ul class="road">
+  <li><span class="dot">✓</span><div><h3>نموذج الذكاء الاصطناعي <span class="st done">مُنجز</span></h3><p>تصنيف خمسة أنواع من العناصر الإنشائية وفق الكود السعودي و ACI.</p></div></li>
+  <li><span class="dot">✓</span><div><h3>التكامل مع برامج التصميم <span class="st done">مُنجز</span></h3><p>نموذج برمجي يعمل على الحاسب ومتكامل مع SAP2000 و ETABS و AutoCAD و Revit.</p></div></li>
+  <li><span class="dot next"></span><div><h3>الكاميرا الحرارية <span class="st dev">قيد التطوير</span></h3><p>التكامل مع كاميرا حرارية للفحص الميداني لما تحت السطح.</p></div></li>
+  <li><span class="dot next"></span><div><h3>التطبيق النهائي <span class="st dev">قيد التطوير</span></h3><p>إطلاق التطبيق الميداني للمهندسين وفرق الموقع.</p></div></li>
+ </ul>
+ <p class="lead" style="font-size:19px;margin-top:26px">الأثر المتوقع: اكتشاف العيوب مبكرًا، وخفض تكاليف الإصلاح وإعادة العمل، ورفع مستوى السلامة في مواقع البناء، دعمًا لمستهدفات رؤية ٢٠٣٠ في جودة البنية التحتية والتحول الرقمي لقطاع التشييد.</p>
+</div></section>
+
+<footer><div class="wrap"><span>سطام نافع الشمري · Sattam Al Shammari</span><span>جامعة الحدود الشمالية · أثر مبتكر 2027</span></div></footer>
+</body>
+</html>
